@@ -2,6 +2,8 @@ from fastapi import FastAPI
 from pydantic import BaseModel
 from fastapi.middleware.cors import CORSMiddleware
 import openai
+import dotenv
+dotenv.load_dotenv()
 import os
 
 app = FastAPI()
